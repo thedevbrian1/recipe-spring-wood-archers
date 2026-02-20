@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omelette recipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Resets */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .font-heading {
+        font-family: "Red Hat Display", sans-serif;
+      }
+
+      body {
+        max-width: 1000px;
+        /* margin-left: auto;
+        margin-right: auto; */
+        margin-inline: auto;
+        padding: 40px;
+        font-family: "Red Hat Text", sans-serif;
+      }
+
+      img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+      }
+
+      h1 {
+        font-size: 50px;
+        margin-top: 40px;
+      }
+
+      p {
+        margin-top: 30px;
+      }
+
+      .content {
+        margin-top: 30px;
+      }
+
+      .spacer {
+        margin-top: 16px;
+      }
+
+      div#preparation {
+        background-color: lightpink;
+        padding: 20px;
+        border-radius: 10px;
+      }
+      h2 {
+        color: brown;
+        font-size: 30px;
+      }
+      div#preparation h2 {
+        color: purple;
+        font-size: 20px;
+      }
+
+      ul,
+      ol {
+        margin-left: 24px;
+      }
+
+      li span {
+        font-weight: 700;
+      }
+
+      li {
+        margin-top: 8px;
+      }
+
+      table {
+        /* border: 1px solid green; */
+        width: 50%;
+        text-align: center;
+      }
+
+      table,
+      tr,
+      td {
+        border-bottom: 1px solid lightgray;
+        border-collapse: collapse;
+      }
+
+      td,
+      th {
+        padding-block: 8px;
+      }
+      tbody tr td:last-child {
+        color: brown;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRJsCDxNF0x3sOX_W4AG4s_yLYgCN4d65A5A&s"
+      alt="An image of an omelette"
+    />
+    <h1 class="font-heading">Simple omelette recipe</h1>
+    <p>
+      An easy and quick dish, perfect for any meal. This classic omelette
+      combines beaten eggs cooked to perfection, optionally filled with your
+      choice of cheese,vegetables or meats.
+    </p>
+
+    <div id="preparation" class="content">
+      <h2>Preparation time</h2>
+      <ul class="spacer">
+        <li><span>Total:</span> Approzimately 10 minutes</li>
+        <li><span>Preparation:</span> 5 minutes</li>
+        <li><span>Cooking:</span> 5 minutes</li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2>Ingredients</h2>
+      <ul class="spacer">
+        <li>2 - 3 large eggs</li>
+        <li>Salt, to taste</li>
+        <li>Pepper, to taste</li>
+        <li>1 tablespoon of butter or oil</li>
+        <li>
+          Optional fillings: cheese, diced vegetables, cooked meats, herbs.
+        </li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2>Instructions</h2>
+      <ol class="spacer">
+        <li>
+          <span>Beat the eggs:</span> In a bowl, beat the eggs with a pinch of
+          salt and pepper until they are well mixed. You can add a tablespoon of
+          water or milk for a fluffer texture.
+        </li>
+        <li>
+          <span>Heat the pan:</span> Place a non-stick frying pan over medium
+          heat and add butter or oil
+        </li>
+        <li>
+          <span>Cook the omelette:</span>
+          Once the butter is melted and bubbly, pour in the eggs. Tilt the pan
+          to ensure the eggs evenly coat the surface.
+        </li>
+        <li>
+          <span>Add fillings(optional):</span> When the eggs begin to set at the
+          edges but are still slightly runny at the middle, sprinkle your chosen
+          fillings over one half of the omelette.
+        </li>
+        <li>
+          <span>Fold and serve:</span> As the omelette continues to cook,
+          carefully lift one edge and fold it over the fillings. Let it cook for
+          another minute, then slide it onto a plate.
+        </li>
+        <li>
+          <span>Enjoy:</span> Serve hot, with additional pepper and salt if
+          needed.
+        </li>
+      </ol>
+    </div>
+
+    <div class="content">
+      <h2>Nutrition</h2>
+      <table class="spacer">
+        <caption>
+          Nutritional values per serving
+        </caption>
+        <thead>
+          <tr>
+            <th>Ingredients</th>
+            <th>Nutritional value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Calories</td>
+            <td>277kCal</td>
+          </tr>
+          <tr>
+            <td>Carbs</td>
+            <td>0g</td>
+          </tr>
+          <tr>
+            <td>Protein</td>
+            <td>20g</td>
+          </tr>
+          <tr>
+            <td>Fat</td>
+            <td>22g</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
